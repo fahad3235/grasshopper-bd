@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grasshopper BD — ঘাসফড়িং</title><meta name="description" content="Offline bilingual field guide to the grasshoppers (ঘাসফড়িং) of Bangladesh.">
+<link rel="stylesheet" href="css/styles.css"></head><body>
+<header><div class="wrap"><div class="hero"><div><h1 id="title">Grasshopper BD <span>ঘাসফড়িং</span></h1>
+<p id="sub">Offline bilingual field guide to Bangladesh's grasshoppers — rice-field species, the 20x jump, life cycle, quiz and your own field log. No network, no account.</p></div>
+<button id="langBtn" type="button">বাংলা</button></div>
+<nav id="tabs" aria-label="Sections"></nav></div></header>
+<main class="wrap">
+<section id="tab-guide" class="tab"><h2 data-i="guideH"></h2><div id="facts" class="grid"></div>
+<p class="note" data-i="guideNote"></p></section>
+<section id="tab-species" class="tab" hidden><h2 data-i="spH"></h2>
+<div class="row"><input id="q" type="search" aria-label="Search species">
+<select id="hab"><option value="all">All / সব</option><option value="rice">Rice field / ধানক্ষেত</option><option value="grass">Grass &amp; margins / ঘাস</option></select></div>
+<p id="spCount" class="note"></p><div id="spList" class="grid"></div><p id="spEmpty" class="note" hidden></p></section>
+<section id="tab-jump" class="tab" hidden><h2 data-i="jumpH"></h2><p data-i="jumpP"></p>
+<div class="row"><label><span data-i="bodyL"></span><input id="jBody" type="number" min="0.5" max="30" step="0.1" value="4"></label>
+<label><span data-i="humanL"></span><input id="jHuman" type="number" min="50" max="250" step="1" value="165"></label>
+<button id="jBtn" type="button" data-i="calc"></button></div><p id="jOut" class="result" aria-live="polite"></p>
+<h3 data-i="lifeH"></h3><div id="stages" class="grid"></div></section>
+<section id="tab-log" class="tab" hidden><h2 data-i="logH"></h2>
+<div class="row"><input id="sPlace" aria-label="Place"><input id="sDate" type="date">
+<input id="sCount" type="number" min="1" value="1" aria-label="Count"><button id="sAdd" type="button" data-i="add"></button></div>
+<p id="sMsg" class="note" aria-live="polite"></p><div id="sList"></div>
+<div class="row"><button id="expBtn" type="button" data-i="exp"></button>
+<label class="fileBtn"><span data-i="imp"></span><input id="impFile" type="file" accept=".json,application/json" hidden></label>
+<button id="wipeBtn" type="button" data-i="wipe"></button></div></section>
+<section id="tab-quiz" class="tab" hidden><h2 data-i="quizH"></h2><form id="quizForm"></form>
+<button id="qBtn" type="button" data-i="check"></button><p id="qOut" class="result" aria-live="polite"></p><p id="qBest" class="note"></p></section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<script src="js/core.js"></script><script src="js/app.js"></script></body></html>
